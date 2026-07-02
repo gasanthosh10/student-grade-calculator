@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Grade Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="calculator">
+      <div class="heading">
+        <p class="tag">Student Project</p>
+        <h1>Grade Calculator</h1>
+        <p class="intro">Enter marks for five subjects and calculate the total, percentage, grade, and result.</p>
+      </div>
+
+      <form id="gradeForm" class="marks-form">
+        <div class="student-row">
+          <label for="studentName">Student Name</label>
+          <input type="text" id="studentName" placeholder="Example: Riya Sharma" autocomplete="off">
+        </div>
+
+        <div class="subjects">
+          <div class="field">
+            <label for="english">English</label>
+            <input type="number" id="english" min="0" max="100" placeholder="0 - 100" required>
+          </div>
+
+          <div class="field">
+            <label for="maths">Maths</label>
+            <input type="number" id="maths" min="0" max="100" placeholder="0 - 100" required>
+          </div>
+
+          <div class="field">
+            <label for="science">Science</label>
+            <input type="number" id="science" min="0" max="100" placeholder="0 - 100" required>
+          </div>
+
+          <div class="field">
+            <label for="social">Social Science</label>
+            <input type="number" id="social" min="0" max="100" placeholder="0 - 100" required>
+          </div>
+
+          <div class="field">
+            <label for="computer">Computer</label>
+            <input type="number" id="computer" min="0" max="100" placeholder="0 - 100" required>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit">Calculate Grade</button>
+          <button type="reset" class="secondary">Clear</button>
+        </div>
+      </form>
+
+      <section id="resultBox" class="result-box hidden" aria-live="polite">
+        <div class="result-title">
+          <p id="resultName">Student Result</p>
+          <span id="statusBadge">Result</span>
+        </div>
+
+        <div class="score-grid">
+          <div>
+            <span>Total Marks</span>
+            <strong id="totalMarks">0 / 500</strong>
+          </div>
+          <div>
+            <span>Percentage</span>
+            <strong id="percentage">0%</strong>
+          </div>
+          <div>
+            <span>Grade</span>
+            <strong id="grade">-</strong>
+          </div>
+        </div>
+
+        <p id="message" class="message"></p>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
